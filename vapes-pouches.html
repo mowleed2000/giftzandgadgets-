@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vapes & Nicotine Pouches | Gadgetz & Giftz Zone Hounslow</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Leaflet CSS for Maps -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                GADGETZ & <span class="primary-text">GIFTZ</span>
+            </a>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#repairs" class="dropdown-trigger">Repairs & Tech <i class="fa-solid fa-chevron-down" style="font-size:0.7rem;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="screen-repair.html"><i class="fa-solid fa-mobile-screen-button"></i> Screen Repair</a></li>
+                            <li><a href="battery-replacement.html"><i class="fa-solid fa-battery-three-quarters"></i> Battery Replacement</a></li>
+                            <li><a href="charging-port.html"><i class="fa-solid fa-bolt"></i> Charging Port Repair</a></li>
+                            <li><a href="water-damage.html"><i class="fa-solid fa-droplet"></i> Water Damage Rescue</a></li>
+                            <li><a href="laptop-repair.html"><i class="fa-solid fa-laptop"></i> Laptop & Tablet Services</a></li>
+                            <li><a href="phones-in-store.html"><i class="fa-solid fa-mobile-button"></i> Refurbished Handsets</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#retail" class="dropdown-trigger">Retail & Gifts <i class="fa-solid fa-chevron-down" style="font-size:0.7rem;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="vapes-pouches.html"><i class="fa-solid fa-smoking"></i> Premium Vapes & Pouches</a></li>
+                            <li><a href="american-confectionery.html"><i class="fa-solid fa-candy-cane"></i> American Confectionery</a></li>
+                            <li><a href="watch-services.html"><i class="fa-solid fa-clock"></i> Watches & Key Cutting</a></li>
+                            <li><a href="home-decor.html"><i class="fa-solid fa-gift"></i> Gifts, Toys & Home Decor</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html" class="btn btn-nav-cta">Book Appointment</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section style="padding: 120px 0 40px; text-align: center;">
+        <div class="container">
+            <span class="section-subtitle">Premium Retail</span>
+            <h1 style="font-size:3rem; margin-top:8px;"><i class="fa-solid fa-smoking primary-text"></i> Premium Vapes & Nicotine Pouches</h1>
+            <p style="color:var(--text-muted); max-width:600px; margin: 16px auto 0;">
+                We stock Hounslow's largest selection of disposable vapes, premium sub-ohm e-liquids, nic salts, and leading nicotine pouch brands at unbeatable prices.
+            </p>
+        </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section class="product-showcase" style="background-color: var(--bg-alternate); border-top:1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+        <div class="container">
+            <div class="text-center">
+                <h2>Disposable Vapes & Pod Systems</h2>
+                <p style="color:var(--text-muted); margin-top:8px;">Authentic products direct from licensed distributors</p>
+            </div>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Elf reuse.jpg" alt="Elf Bar Disposable" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-brand">Elf Bar</span>
+                        <h4 class="product-name">600 V2 series</h4>
+                        <div class="product-meta-row">
+                            <span style="font-weight:700;">£4.99 each</span>
+                            <span class="product-badge">Multi-buy offers</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Lost Mary reuse.jpg" alt="Lost Mary" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-brand">Lost Mary</span>
+                        <h4 class="product-name">QM600 / BM600</h4>
+                        <div class="product-meta-row">
+                            <span style="font-weight:700;">£4.99 each</span>
+                            <span class="product-badge">Top Flavours</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="IVG Reuse 1.jpg" alt="IVG 2400" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-brand">IVG</span>
+                        <h4 class="product-name">IVG 2400 Multi-Pod</h4>
+                        <div class="product-meta-row">
+                            <span style="font-weight:700;">£11.99 each</span>
+                            <span class="product-badge">4-in-1 pods</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Pablo reuse.jpg" alt="Elux Legend" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-brand">Elux</span>
+                        <h4 class="product-name">Legend Nic Salts 10ml</h4>
+                        <div class="product-meta-row">
+                            <span style="font-weight:700;">£3.49 / 3 for £9</span>
+                            <span class="product-badge">10mg & 20mg</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 60px;">
+                <h2>Premium Nicotine Pouches</h2>
+                <p style="color:var(--text-muted); margin-top:8px;">100% tobacco-free high strength pouches</p>
+            </div>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="ZYN Pouches Reuse.webp" alt="ZYN Pouches" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-brand">ZYN</span>
+                        <h4 class="product-name">ZYN Nicotine Pouches</h4>
+                        <div class="product-meta-row">
+                            <span style="font-weight:700;">From £6.50</span>
+                            <span class="product-badge">Swedish Quality</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Velo reuse.jpg" alt="Velo Pouches" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-brand">Velo</span>
+                        <h4 class="product-name">Velo Nicotine Pouches</h4>
+                        <div class="product-meta-row">
+                            <span style="font-weight:700;">From £5.99</span>
+                            <span class="product-badge">Fast Acting</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Nordic Reuse.webp" alt="Nordic Spirit" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-brand">Nordic Spirit</span>
+                        <h4 class="product-name">Nordic Spirit Tub</h4>
+                        <div class="product-meta-row">
+                            <span style="font-weight:700;">From £6.20</span>
+                            <span class="product-badge">Cool Mint / Citrus</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="Pablo reuse.jpg" alt="Pablo Pouches" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-brand">Pablo</span>
+                        <h4 class="product-name">Pablo Extra Strong</h4>
+                        <div class="product-meta-row">
+                            <span style="font-weight:700;">£6.99 / tub</span>
+                            <span class="product-badge">Extreme Strength</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:80px 0; text-align:center;">
+        <div class="container">
+            <h3 style="margin-bottom:20px;">Looking for a particular brand or flavor?</h3>
+            <p style="color:var(--text-muted); max-width:600px; margin:0 auto 24px;">
+                We refresh our inventory weekly. Stop in-store at 255 High St Hounslow to view our full display shelves!
+            </p>
+            <a href="contact.html" class="btn btn-primary">Find Our Store</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="footer-logo">
+                    GADGETZ & <span class="primary-text">GIFTZ</span>
+                </a>
+                <p class="footer-text">
+                    Your premier destination in Hounslow for premium device repairs, key cutting, watch repairs, vapes, sweets, and quirky home decor.
+                </p>
+                <div class="badges-row" style="margin-top: 10px;">
+                    <span class="badge"><i class="fa-solid fa-star"></i> 4.5 Stars</span>
+                    <span class="badge"><i class="fa-solid fa-shield-halved"></i> 31 Reviews</span>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Tech Services</h4>
+                <ul class="footer-links">
+                    <li><a href="screen-repair.html">Screen Repair</a></li>
+                    <li><a href="battery-replacement.html">Battery Replacement</a></li>
+                    <li><a href="charging-port.html">Charging Port Repair</a></li>
+                    <li><a href="water-damage.html">Water Damage Restoration</a></li>
+                    <li><a href="laptop-repair.html">Laptop & Tablet Repairs</a></li>
+                    <li><a href="phones-in-store.html">Refurbished Phones</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Retail Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="vapes-pouches.html">Vapes & E-Liquids</a></li>
+                    <li><a href="american-confectionery.html">American Candy & Sodas</a></li>
+                    <li><a href="watch-services.html">Watch Services & Key Cutting</a></li>
+                    <li><a href="home-decor.html">Home Decor, Gifts & Toys</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Details</h4>
+                <div class="footer-info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>255 High St, Hounslow, TW3 1EA</span>
+                </div>
+                <div class="footer-info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>07438 534736</span>
+                </div>
+                <div class="footer-info-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>
+                        Mon - Sat: 9:00 AM - 7:30 PM<br>
+                        Sun: 9:45 AM - 6:30 PM
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Gadgetz & Giftz Zone. All rights reserved.</p>
+            <p>Designed with premium quality & fast-loading tech.</p>
+        </div>
+    </footer>
+    
+    <!-- Mobile Navigation Toggle Script -->
+    <script>
+        // Hamburger toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.querySelector('i').classList.toggle('fa-bars');
+            hamburger.querySelector('i').classList.toggle('fa-xmark');
+        });
+
+        // Mobile dropdown toggle
+        const dropdownTriggers = document.querySelectorAll('.dropdown-trigger');
+        dropdownTriggers.forEach(trigger => {
+            trigger.addEventListener('click', (e) => {
+                if (window.innerWidth <= 768) {
+                    e.preventDefault();
+                    const menu = trigger.nextElementSibling;
+                    if (menu) {
+                        menu.classList.toggle('active');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
